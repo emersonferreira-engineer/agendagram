@@ -1,14 +1,7 @@
-# AgendaGram — Painel de Agendamento
+AgendaGram — Painel PWA de Agendamento para Instagram
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+Aplicação web progressiva desenvolvida em React, TypeScript, Express, tRPC, Drizzle ORM e MySQL para organização e agendamento de conteúdos destinados a contas profissionais do Instagram.
+O projeto inclui suporte a múltiplas contas, calendário editorial, criação de posts para Feed, Reels, Carrossel e Stories, autenticação, integração OAuth com a Meta, armazenamento de mídia, publicação agendada e interface responsiva mobile-first.
+A integração com a API oficial da Meta foi estruturada com autenticação OAuth e variáveis de ambiente protegidas. A publicação em produção depende da aprovação, ativação e permissões do aplicativo na plataforma Meta.
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
-
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
-
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
-
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+Status: protótipo funcional publicado, com integração Meta dependente da configuração externa do aplicativo e das permissões administrativas da conta Business.
